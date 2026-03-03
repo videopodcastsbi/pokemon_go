@@ -1,0 +1,31 @@
+# Root gitignore for LKPD Project
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Vercel
+.vercel/
+
+# SQLite database files
+*.db
+*.db-shm
+*.db-wal
+
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+*.iml
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
